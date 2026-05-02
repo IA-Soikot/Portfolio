@@ -43,8 +43,9 @@ body {
   font-weight: 100;
   width: 1200px;
   border-radius: 40px;
-  background-color: #0f0f0fe8;
-  filter: blur(100%);
+  background-color: #0f0f0fc5;
+  backdrop-filter: blur(30px);
+  
 }
 .nav-links{
   display: flex;
